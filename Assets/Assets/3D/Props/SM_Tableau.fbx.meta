@@ -1,9 +1,24 @@
 fileFormatVersion: 2
-guid: 084bb3ea2a00f614794eabc555efc3af
+guid: a24752bc57e6cbf4ba8113474af3c02b
 ModelImporter:
   serializedVersion: 22200
   internalIDToNameTable: []
-  externalObjects: {}
+  externalObjects:
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_Bois
+    second: {fileID: 2100000, guid: 7bd42bcfb8f63544190d2c36e53adc3b, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_Metal
+    second: {fileID: 2100000, guid: c2fc3f7a852de7e4ea8e01f9664e59cd, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_Tissus
+    second: {fileID: 2100000, guid: 752e9ff504503f24d9362322bd49af09, type: 2}
   materials:
     materialImportMode: 2
     materialName: 0

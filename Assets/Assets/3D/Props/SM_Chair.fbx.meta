@@ -3,7 +3,17 @@ guid: a1b38d3a9f05d6845a9a8b2fc355262b
 ModelImporter:
   serializedVersion: 22200
   internalIDToNameTable: []
-  externalObjects: {}
+  externalObjects:
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_Chair
+    second: {fileID: 2100000, guid: 4ed77878d4fe5f34abdb73abce3a61d3, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_Metal
+    second: {fileID: 2100000, guid: c2fc3f7a852de7e4ea8e01f9664e59cd, type: 2}
   materials:
     materialImportMode: 2
     materialName: 0
