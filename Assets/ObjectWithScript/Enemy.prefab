@@ -184,7 +184,7 @@ MonoBehaviour:
   extractionPoint: {fileID: 0}
   trashPoint: {fileID: 0}
   trashRummagingTime: 5
-  stunDuration: 0
+  stunDuration: 5
 --- !u!114 &6574333926954273312
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -201,7 +201,6 @@ MonoBehaviour:
   extractionPoint: {fileID: 0}
   trashRummaging: 0
   stunTime: 0
-  fleePlayer: 0
 --- !u!114 &884447847211795649
 MonoBehaviour:
   m_ObjectHideFlags: 0

@@ -9,6 +9,9 @@ public class S_EnemyMovement : MonoBehaviour
     [SerializeField] public float trashRummaging;
     [SerializeField] public float stunTime;
     
+    [SerializeField] public float fleeSpeed;
+    [SerializeField] public float fleeDuration;
+    
     private GameObject _playerRef;
     private NavMeshAgent _agent;
     private Rigidbody _rigidbody;
@@ -30,16 +33,8 @@ public class S_EnemyMovement : MonoBehaviour
     void Update()
     {
         
-        if (enemyState == E_EnemyState.Stun)
-        {
-            
-        }
-        
-        if (enemyState == E_EnemyState.FleeCharacter)
-        {
-            
-        }
-        
+        if (enemyState == E_EnemyState.Stun) { return; }
+        if (enemyState == E_EnemyState.FleeCharacter) { return; }
         if (enemyState == E_EnemyState.Fleeing ) { MovementToFlee(); return; }
         if (enemyState == E_EnemyState.Rummage) { Rummage(); return; }
         if (enemyState == E_EnemyState.MoveTowardsTrash) { MovementToTrash(); return; }
@@ -79,6 +74,34 @@ public class S_EnemyMovement : MonoBehaviour
         {
             print("arrived at end");  
         }
+    }
+
+    public void FleeFromCharacter()
+    {
+        
+    }
+
+    private void StopFleeCharacter()
+    {
+        if (keptEnemyState == E_EnemyState.Rummage)
+        {
+            enemyState = E_EnemyState.MoveTowardsTrash;
+            return;
+        }
+        enemyState = keptEnemyState;
+    }
+
+    public void Stun()
+    {
+        _agent.isStopped = true;
+        enemyState = E_EnemyState.Stun;
+        Invoke(nameof(StopStun), stunTime);
+    }
+
+    public void StopStun()
+    {
+        _agent.isStopped = false;
+        enemyState = keptEnemyState;
     }
 }
 

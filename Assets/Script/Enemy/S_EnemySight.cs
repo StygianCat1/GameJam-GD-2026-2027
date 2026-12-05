@@ -2,6 +2,9 @@ using UnityEngine;
 
 public class S_EnemySight : MonoBehaviour
 {
+    
+    [SerializeField] public float sightDistance;
+    
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {

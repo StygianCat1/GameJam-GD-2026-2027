@@ -5,9 +5,6 @@ public class S_EnemyStats : MonoBehaviour
 {
     [Header("Movement stats")]
     [SerializeField] public float enemySpeed;
-    [SerializeField] public float seeDistance;
-    [SerializeField] public float fleeSpeed;
-    [SerializeField] public float fleeDuration;
     
     [Header("Movement target point")]
     [SerializeField] public GameObject extractionPoint;
@@ -28,7 +25,7 @@ public class S_EnemyStats : MonoBehaviour
         _agent.speed = enemySpeed;
         _enemyMovement = GetComponent<S_EnemyMovement>();
         FindNearestTrash();
-        GiveInformationToOtherScript();
+        _enemyMovement.nearestTrash = trashPoint;
     }
 
     private void FindNearestTrash()
@@ -48,12 +45,5 @@ public class S_EnemyStats : MonoBehaviour
             }
         }
         trashPoint = nearestTrash;
-    }
-
-    private void GiveInformationToOtherScript()
-    {
-        _enemyMovement.stunTime = stunDuration;
-        _enemyMovement.nearestTrash = trashPoint;
-        _enemyMovement.trashRummaging = trashRummagingTime;
     }
 }
