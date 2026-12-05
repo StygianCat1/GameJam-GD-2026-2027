@@ -1,0 +1,100 @@
+using System;
+using System.Collections.Generic;
+using Unity.VisualScripting;
+using UnityEngine;
+using Random = UnityEngine.Random;
+
+[System.Serializable]
+public class RacoonSpawner
+{
+    [SerializeField] public GameObject RacoonSpawnerGameObject;
+    [SerializeField] public bool canSpawnHere = false;
+}
+
+[System.Serializable]
+public class WaveSpawnableRacoon
+{
+    [SerializeField] public GameObject RacoonPrefab;
+    [SerializeField] [Range(0,100)] public int SpawnPercentile;
+}
+
+
+public class S_RacoonSpawner : MonoBehaviour
+{
+    [SerializeField] public List<RacoonSpawner> Spawners;
+    
+    [SerializeField] public List<WaveSpawnableRacoon> RacoonsType;
+    
+    [SerializeField] public float TimeBetweenSpawns = 5.0f;
+    
+    [SerializeField] public int totalOfRacoonToSpawn = 10;
+    
+    
+    // Start is called once before the first execution of Update after the MonoBehaviour is created
+    private void Start()
+    {
+        CheckRacoonSpawnTypePercentile();
+        
+        SpawnRacoon();
+    }
+
+    // Update is called once per frame
+    void Update()
+    {
+        
+    }
+
+    private void CheckRacoonSpawnTypePercentile()
+    {
+        int RacoonSpawnPercentile = 0;
+        for (int i = 0; i < RacoonsType.Count; i++)
+        {
+            RacoonSpawnPercentile += RacoonsType[i].SpawnPercentile;
+        }
+
+        if (RacoonSpawnPercentile == 100)
+        {
+            print("Racoon Spawn percentile is 100");
+            return;
+        }
+        print("not enough or too much percentile to have good  spawn, it is " + RacoonSpawnPercentile);
+    }
+
+    private void SpawnRacoon()
+    {
+        if (totalOfRacoonToSpawn <= 0)
+        {
+            //Wave finished, need to go to next level
+            return;
+        }
+        
+        int currentSpawnPercentile = 0;
+        int randomRacoonSpawnNumber = Random.Range(1, 101);
+        for (int i = 0; i < RacoonsType.Count; i++)
+        {
+            if (RacoonsType[i].SpawnPercentile == 0)
+            {
+                print("break as enemy spawn percentile is 0");
+                break ;
+            }
+            
+            if (currentSpawnPercentile + 1 <= randomRacoonSpawnNumber && currentSpawnPercentile + RacoonsType[i].SpawnPercentile >= randomRacoonSpawnNumber)
+            {
+                List<int> possibleSpawner = new List<int>();
+                for (int j = 0; j < Spawners.Count; j++)
+                {
+                    if (Spawners[j].canSpawnHere)
+                    {
+                        possibleSpawner.Add(j);
+                    }
+                }
+                int randomSpawner = Random.Range(0, possibleSpawner.Count);
+                Instantiate(RacoonsType[i].RacoonPrefab, Spawners[randomSpawner].RacoonSpawnerGameObject.transform.position, Spawners[randomSpawner].RacoonSpawnerGameObject.transform.rotation);
+                totalOfRacoonToSpawn -= 1;
+                Invoke(nameof(SpawnRacoon), TimeBetweenSpawns);
+                return;
+            }
+            currentSpawnPercentile += RacoonsType[i].SpawnPercentile;
+        }
+    }
+}

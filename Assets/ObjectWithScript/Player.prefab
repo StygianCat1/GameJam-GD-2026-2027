@@ -18,6 +18,8 @@ GameObject:
   - component: {fileID: -2639314411933194172}
   - component: {fileID: -6319730157306482824}
   - component: {fileID: 7546059967771775997}
+  - component: {fileID: 4778538112538559630}
+  - component: {fileID: 2360766379869739456}
   m_Layer: 0
   m_Name: Player
   m_TagString: Player
@@ -245,6 +247,43 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: a1d2a8306adaa3740a8093060789329f, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+--- !u!114 &4778538112538559630
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1594450641548794144}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8b3addc57f4a5144485798a1919588ff, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  boomerangToShow: {fileID: 7932990288462452214}
+  boomerangToLaunch: {fileID: 8165951382317458592, guid: e73568756d684a54eb8dc8b49abf621f, type: 3}
+  boomerangDistance: 15
+  boomerangSpeed: 20
+  throwPosition: {x: 0, y: 0, z: 0}
+--- !u!114 &2360766379869739456
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1594450641548794144}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1e3fdca004f2d45fe8abbed571a8abd5, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  m_SerializedVersion: 0
+  m_OverrideArea: 0
+  m_Area: 0
+  m_OverrideGenerateLinks: 0
+  m_GenerateLinks: 0
+  m_IgnoreFromBuild: 1
+  m_ApplyToChildren: 1
+  m_AffectedAgents: ffffffff
 --- !u!1 &7932990288462452214
 GameObject:
   m_ObjectHideFlags: 0
