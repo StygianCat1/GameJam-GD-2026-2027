@@ -3,7 +3,17 @@ guid: be3cb5c251bc3564f97061fb6cce969c
 ModelImporter:
   serializedVersion: 22200
   internalIDToNameTable: []
-  externalObjects: {}
+  externalObjects:
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_Metal
+    second: {fileID: 2100000, guid: c2fc3f7a852de7e4ea8e01f9664e59cd, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_ToucheClavier
+    second: {fileID: 2100000, guid: f44c643da817d6d4988f68a3ae2bd856, type: 2}
   materials:
     materialImportMode: 2
     materialName: 0
