@@ -31,18 +31,7 @@ public class S_EnemyMovement : MonoBehaviour
     // Update is called once per frame
     void Update()
     {
-        
-        if (fleeingScene)
-        {
-            MovementToFlee();
-            return;
-        }
-        if (rummaging)
-        {
-            Rummage();
-            return;
-        }
-        MovementToTrash();
+
     }
 
     private void MovementToTrash()
@@ -68,7 +57,7 @@ public class S_EnemyMovement : MonoBehaviour
 
     private void MovementToFlee()
     {
-        print("Fleeing");
+        //print("Fleeing");
         _agent.SetDestination(extractionPoint.transform.position);
         /*if (Vector3.Distance(transform.position, nearestTrash.transform.position) <= _agent.stoppingDistance + 1)
         {

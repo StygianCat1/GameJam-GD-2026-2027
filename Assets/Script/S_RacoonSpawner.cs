@@ -85,7 +85,6 @@ public class S_RacoonSpawner : MonoBehaviour
                 {
                     if (Spawners[j].canSpawnHere)
                     {
-                        print(j);
                         possibleSpawner.Add(j);
                     }
                 }

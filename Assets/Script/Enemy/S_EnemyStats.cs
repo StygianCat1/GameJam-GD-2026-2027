@@ -37,11 +37,17 @@ public class S_EnemyStats : MonoBehaviour
         GameObject nearestTrash = null;
         for (int i = 0; i < trashArray.Length; i++)
         {
-            if (nearestTrash == null || Vector3.Distance(transform.position, trashArray[i].transform.position) < Vector3.Distance(nearestTrash.transform.position, trashArray[i].transform.position))
+            if (nearestTrash == null)
+            {
+                nearestTrash = trashArray[0];
+            }
+            
+            if (Vector3.Distance(transform.position, trashArray[i].transform.position) < Vector3.Distance(transform.position, nearestTrash.transform.position))
             {
                 nearestTrash = trashArray[i];
             }
         }
+        print(nearestTrash);
         trashPoint = nearestTrash;
     }
 
