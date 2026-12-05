@@ -46,7 +46,6 @@ public class S_EnemyMovement : MonoBehaviour
 
     private void MovementToTrash()
     {
-        print("moving to trash");
         _agent.SetDestination(nearestTrash.transform.position);
         if (Vector3.Distance(transform.position, nearestTrash.transform.position) <= _agent.stoppingDistance + 1)
         {

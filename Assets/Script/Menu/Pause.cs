@@ -1,28 +1,26 @@
+using System;
 using UnityEngine;
+using UnityEngine.SceneManagement;
 
 public class Pause : MonoBehaviour
 {
     public GameObject container;
-   
-    // Update is called once per frame
-    void Update()
-    {
-        if (Input.GetKeyDown(KeyCode.Escape))
-        {
-            container.SetActive(true);
-            Time.timeScale = 0;
-        }
 
+    private void OnEnable()
+    {
+        Cursor.visible = true;
+        Time.timeScale = 0;
     }
 
     public void ResumeButton()
     {
-       container.SetActive(false);
        Time.timeScale = 1;
+       Cursor.visible = false;
+       gameObject.SetActive(false);
     }
 
     public void MainMenuButton()
     {
-        UnityEngine.SceneManagement.SceneManager.LoadScene("MainMenuScene");
+        SceneManager.LoadScene("MainMenuScene");
     }
 }

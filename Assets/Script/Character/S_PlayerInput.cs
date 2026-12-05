@@ -7,6 +7,7 @@ public class S_PlayerInput : MonoBehaviour
     private S_Movement _playerMovements;
     private S_Interact _playerInteract;
     private S_Attack _playerAttack;
+    private S_PauseMenu _pauseMenu;
 
 
     public Vector2 look;
@@ -16,6 +17,7 @@ public class S_PlayerInput : MonoBehaviour
     public bool interact = false;
     public bool launchAttackMelee = false;
     public bool launchAttackProjectile = false;
+    public bool pause = false;
 
     public bool sprintGetSet
     {
@@ -67,12 +69,23 @@ public class S_PlayerInput : MonoBehaviour
         }
     }
 
+    public bool pauseGetSet
+    {
+        get { return pause; }
+        set
+        {
+            pause = value;
+            _pauseMenu.OpenPauseManu();
+        }
+    }
+
 
     private void Start()
     {
         _playerMovements = GetComponent<S_Movement>();
         _playerInteract = GetComponent<S_Interact>();
         _playerAttack = GetComponent<S_Attack>();
+        _pauseMenu = GetComponent<S_PauseMenu>();
     }
 
     private void OnLook(InputValue value)
@@ -108,6 +121,11 @@ public class S_PlayerInput : MonoBehaviour
     private void OnAttackProjectile(InputValue value)
     {
         projectileAttackGetSet = value.isPressed;
+    }
+
+    public void OnPause(InputValue value)
+    {
+        pauseGetSet = value.isPressed;
     }
 }
 
