@@ -40,12 +40,10 @@ public class S_Boomerang : MonoBehaviour
             RaycastHit hit;
             if (Physics.Raycast(boomerangToShow.transform.position, boomerangToShow.transform.forward, out hit, boomerangDistance))
             {
-                print("touched object" + hit.collider.gameObject.name);
                 boomerangMovement.attackTarget = hit.point;
             }
             else
             {
-                print("touched nothing");
                 boomerangMovement.attackTarget = transform.position + boomerangToShow.transform.forward * boomerangDistance;
             }
         }
