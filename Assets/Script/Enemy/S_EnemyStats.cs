@@ -7,13 +7,7 @@ public class S_EnemyStats : MonoBehaviour
     [SerializeField] public float enemySpeed;
     
     [Header("Movement target point")]
-    [SerializeField] public GameObject extractionPoint;
     [SerializeField] public GameObject trashPoint;
-    
-    [Header("Other")]
-    [SerializeField] public float trashRummagingTime;
-    [SerializeField] public float stunDuration;
-    
     
     private NavMeshAgent _agent;
     private S_EnemyMovement _enemyMovement;

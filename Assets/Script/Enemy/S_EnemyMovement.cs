@@ -19,6 +19,7 @@ public class S_EnemyMovement : MonoBehaviour
     private E_EnemyState enemyState = E_EnemyState.MoveTowardsTrash;
     private E_EnemyState keptEnemyState;
     private float trashCounter;
+    private float normalSpeed;
     
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
@@ -78,11 +79,19 @@ public class S_EnemyMovement : MonoBehaviour
 
     public void FleeFromCharacter()
     {
+        Vector3 directionToPlayer = _playerRef.transform.position - transform.position;
+        Vector3 oppositeDirection = transform.position - directionToPlayer;
         
+        _agent.SetDestination(oppositeDirection);
+        
+        normalSpeed = _agent.speed;
+        _agent.speed = fleeSpeed;
+        Invoke(nameof(StopFleeCharacter), fleeDuration);
     }
 
     private void StopFleeCharacter()
     {
+        _agent.speed = normalSpeed;
         if (keptEnemyState == E_EnemyState.Rummage)
         {
             enemyState = E_EnemyState.MoveTowardsTrash;

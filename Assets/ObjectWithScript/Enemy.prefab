@@ -178,13 +178,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   enemySpeed: 5
-  seeDistance: 10
-  fleeSpeed: 8
-  fleeDuration: 3
-  extractionPoint: {fileID: 0}
   trashPoint: {fileID: 0}
-  trashRummagingTime: 5
-  stunDuration: 5
 --- !u!114 &6574333926954273312
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -199,8 +193,10 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   nearestTrash: {fileID: 0}
   extractionPoint: {fileID: 0}
-  trashRummaging: 0
-  stunTime: 0
+  trashRummaging: 5
+  stunTime: 3
+  fleeSpeed: 8
+  fleeDuration: 3
 --- !u!114 &884447847211795649
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -213,6 +209,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 84ab3c03ee1bd274ca3a7531b957b5c7, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  sightDistance: 5
 --- !u!114 &-8917900996641898858
 MonoBehaviour:
   m_ObjectHideFlags: 0
