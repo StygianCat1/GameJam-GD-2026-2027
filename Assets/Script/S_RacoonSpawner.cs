@@ -89,7 +89,8 @@ public class S_RacoonSpawner : MonoBehaviour
                     }
                 }
                 int randomSpawner = Random.Range(0, possibleSpawner.Count);
-                Instantiate(RacoonsType[i].RacoonPrefab, Spawners[possibleSpawner[randomSpawner]].RacoonSpawnerGameObject.transform.position, Spawners[possibleSpawner[randomSpawner]].RacoonSpawnerGameObject.transform.rotation);
+                GameObject racoons = Instantiate(RacoonsType[i].RacoonPrefab, Spawners[possibleSpawner[randomSpawner]].RacoonSpawnerGameObject.transform.position, Spawners[possibleSpawner[randomSpawner]].RacoonSpawnerGameObject.transform.rotation);
+                racoons.GetComponent<S_EnemyMovement>().extractionPoint = Spawners[possibleSpawner[randomSpawner]].RacoonSpawnerGameObject.transform;
                 totalOfRacoonToSpawn -= 1;
                 Invoke(nameof(SpawnRacoon), TimeBetweenSpawns);
                 return;

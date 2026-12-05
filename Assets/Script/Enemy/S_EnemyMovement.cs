@@ -1,3 +1,4 @@
+using Script.Enemy;
 using UnityEngine;
 using UnityEngine.AI;
 
@@ -11,13 +12,10 @@ public class S_EnemyMovement : MonoBehaviour
     private GameObject _playerRef;
     private NavMeshAgent _agent;
     private Rigidbody _rigidbody;
-    
-    public bool fleePlayer = false;
-    private float trashCounter = 0;
-    private bool stunned = false;
-    private bool rummaging = false;
-    private bool fleeingScene = false;
-    
+
+    private E_EnemyState enemyState = E_EnemyState.MoveTowardsTrash;
+    private E_EnemyState keptEnemyState;
+    private float trashCounter;
     
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
@@ -31,16 +29,33 @@ public class S_EnemyMovement : MonoBehaviour
     // Update is called once per frame
     void Update()
     {
-
+        
+        if (enemyState == E_EnemyState.Stun)
+        {
+            
+        }
+        
+        if (enemyState == E_EnemyState.FleeCharacter)
+        {
+            
+        }
+        
+        if (enemyState == E_EnemyState.Fleeing ) { MovementToFlee(); return; }
+        if (enemyState == E_EnemyState.Rummage) { Rummage(); return; }
+        if (enemyState == E_EnemyState.MoveTowardsTrash) { MovementToTrash(); return; }
+        
+        
+        MovementToTrash();
     }
 
     private void MovementToTrash()
     {
-        
+        print("moving to trash");
         _agent.SetDestination(nearestTrash.transform.position);
         if (Vector3.Distance(transform.position, nearestTrash.transform.position) <= _agent.stoppingDistance + 1)
         {
-            rummaging = true;   
+            enemyState = E_EnemyState.Rummage;
+            keptEnemyState = E_EnemyState.Rummage;
         }
     }
 
@@ -49,7 +64,9 @@ public class S_EnemyMovement : MonoBehaviour
         
         if (trashCounter >= trashRummaging)
         {
-            fleeingScene = true;
+            
+            enemyState = E_EnemyState.Fleeing;
+            keptEnemyState = E_EnemyState.Fleeing;
             return;
         }
         trashCounter += Time.deltaTime;
@@ -57,12 +74,11 @@ public class S_EnemyMovement : MonoBehaviour
 
     private void MovementToFlee()
     {
-        //print("Fleeing");
         _agent.SetDestination(extractionPoint.transform.position);
-        /*if (Vector3.Distance(transform.position, nearestTrash.transform.position) <= _agent.stoppingDistance + 1)
+        if (Vector3.Distance(transform.position, extractionPoint.transform.position) <= _agent.stoppingDistance + 1)
         {
-            rummaging = true;   
-        }*/
+            print("arrived at end");  
+        }
     }
 }
 

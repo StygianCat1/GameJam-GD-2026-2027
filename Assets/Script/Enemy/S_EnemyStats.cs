@@ -47,7 +47,6 @@ public class S_EnemyStats : MonoBehaviour
                 nearestTrash = trashArray[i];
             }
         }
-        print(nearestTrash);
         trashPoint = nearestTrash;
     }
 
@@ -56,6 +55,5 @@ public class S_EnemyStats : MonoBehaviour
         _enemyMovement.stunTime = stunDuration;
         _enemyMovement.nearestTrash = trashPoint;
         _enemyMovement.trashRummaging = trashRummagingTime;
-        _enemyMovement.extractionPoint =  transform; 
     }
 }
