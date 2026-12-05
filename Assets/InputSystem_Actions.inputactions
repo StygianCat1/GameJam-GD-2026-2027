@@ -57,7 +57,7 @@
                     "id": "24ca8a07-c4c0-4dea-a56b-31ddf67e85c5",
                     "expectedControlType": "",
                     "processors": "",
-                    "interactions": "",
+                    "interactions": "Press(behavior=2)",
                     "initialStateCheck": false
                 },
                 {
@@ -66,7 +66,7 @@
                     "id": "852140f2-7766-474d-8707-702459ba45f3",
                     "expectedControlType": "",
                     "processors": "",
-                    "interactions": "Hold",
+                    "interactions": "",
                     "initialStateCheck": false
                 },
                 {
@@ -312,7 +312,7 @@
                 {
                     "name": "",
                     "id": "ca4617cd-a24a-4088-a98f-1f5fbb595b8d",
-                    "path": "",
+                    "path": "<Mouse>/rightButton",
                     "interactions": "",
                     "processors": "",
                     "groups": "",

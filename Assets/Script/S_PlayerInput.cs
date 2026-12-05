@@ -40,19 +40,31 @@ public class S_PlayerInput : MonoBehaviour
     public bool interactGetSet
     {
         get { return interact; }
-        set { interact = value; }
+        set
+        {
+            interact = value;
+            _playerInteract.Interact();
+        }
     }
 
     public bool meleeAttackGetSet
     {
         get { return launchAttackMelee; }
-        set { launchAttackMelee = value; }
+        set
+        {
+            launchAttackMelee = value;
+            _playerAttack.UseMeleeAttack();
+        }
     }
 
     public bool projectileAttackGetSet
     {
         get { return launchAttackProjectile; }
-        set { launchAttackProjectile = value; }
+        set
+        {
+            launchAttackProjectile = value;
+            _playerAttack.UseProjectileAttack(launchAttackProjectile);
+        }
     }
 
 
