@@ -6,19 +6,12 @@ public class S_BoomerangMovement : MonoBehaviour
     
     public S_Boomerang boomerangScript;
     
-    //[SerializeField] public S_RotateBoomerang rotator;
     [SerializeField] public S_Boomerang boomerangSpawnerRef;
     [SerializeField] public Vector3 attackTarget;
     [SerializeField] public Vector3 playerTarget;
     [SerializeField] public float moveSpeed;
     private bool isThrown = true;
     private bool isReturning = false;
-    
-    // Start is called once before the first execution of Update after the MonoBehaviour is created
-    void Start()
-    {
-        //rotator = GetComponent<S_RotateBoomerang>();
-    }
 
     // Update is called once per frame
     void Update()
