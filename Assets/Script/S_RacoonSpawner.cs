@@ -85,11 +85,12 @@ public class S_RacoonSpawner : MonoBehaviour
                 {
                     if (Spawners[j].canSpawnHere)
                     {
+                        print(j);
                         possibleSpawner.Add(j);
                     }
                 }
                 int randomSpawner = Random.Range(0, possibleSpawner.Count);
-                Instantiate(RacoonsType[i].RacoonPrefab, Spawners[randomSpawner].RacoonSpawnerGameObject.transform.position, Spawners[randomSpawner].RacoonSpawnerGameObject.transform.rotation);
+                Instantiate(RacoonsType[i].RacoonPrefab, Spawners[possibleSpawner[randomSpawner]].RacoonSpawnerGameObject.transform.position, Spawners[possibleSpawner[randomSpawner]].RacoonSpawnerGameObject.transform.rotation);
                 totalOfRacoonToSpawn -= 1;
                 Invoke(nameof(SpawnRacoon), TimeBetweenSpawns);
                 return;

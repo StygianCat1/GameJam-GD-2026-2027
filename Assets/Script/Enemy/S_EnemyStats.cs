@@ -1,4 +1,5 @@
 using UnityEngine;
+using UnityEngine.AI;
 
 public class S_EnemyStats : MonoBehaviour
 {
@@ -12,16 +13,43 @@ public class S_EnemyStats : MonoBehaviour
     [SerializeField] public GameObject extractionPoint;
     [SerializeField] public GameObject trashPoint;
     
+    [Header("Other")]
+    [SerializeField] public float trashRummagingTime;
+    [SerializeField] public float stunDuration;
+    
+    
+    private NavMeshAgent _agent;
+    private S_EnemyMovement _enemyMovement;
     
     // Start is called once before the first execution of Update after the MonoBehaviour is created
-    void Start()
+    private void Start()
     {
-        
+        _agent = GetComponent<NavMeshAgent>();
+        _agent.speed = enemySpeed;
+        _enemyMovement = GetComponent<S_EnemyMovement>();
+        FindNearestTrash();
+        GiveInformationToOtherScript();
     }
 
-    // Update is called once per frame
-    void Update()
+    private void FindNearestTrash()
     {
-        
+        GameObject[] trashArray = GameObject.FindGameObjectsWithTag("Trash");
+        GameObject nearestTrash = null;
+        for (int i = 0; i < trashArray.Length; i++)
+        {
+            if (nearestTrash == null || Vector3.Distance(transform.position, trashArray[i].transform.position) < Vector3.Distance(nearestTrash.transform.position, trashArray[i].transform.position))
+            {
+                nearestTrash = trashArray[i];
+            }
+        }
+        trashPoint = nearestTrash;
+    }
+
+    private void GiveInformationToOtherScript()
+    {
+        _enemyMovement.stunTime = stunDuration;
+        _enemyMovement.nearestTrash = trashPoint;
+        _enemyMovement.trashRummaging = trashRummagingTime;
+        _enemyMovement.extractionPoint =  transform; 
     }
 }

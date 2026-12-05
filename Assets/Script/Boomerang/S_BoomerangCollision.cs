@@ -7,7 +7,7 @@ public class S_BoomerangCollision : MonoBehaviour
     {
         if (other.gameObject.tag == "Enemy")
         {
-            print("hit enemy");
+            //other.gameObject.GetComponent<S_EnemyMovement>().Stun();
         }
     }
 }
