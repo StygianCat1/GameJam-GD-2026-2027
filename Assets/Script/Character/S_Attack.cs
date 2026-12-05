@@ -3,23 +3,18 @@ using UnityEngine;
 public class S_Attack : MonoBehaviour
 {
     private S_Boomerang _boomerang;
-    
+    private S_MeleeAttack _meleeAttack;
     
     // Start is called once before the first execution of Update after the MonoBehaviour is created
-    void Start()
-    {
-        
-    }
-
-    // Update is called once per frame
-    void Update()
+    private void Start()
     {
         _boomerang = GetComponent<S_Boomerang>();
+        _meleeAttack = GetComponent<S_MeleeAttack>();
     }
-
+    
     public void UseMeleeAttack()
     {
-        print("use melee");   
+        _meleeAttack.MeleeAttackLaunch();
     }
 
     public void UseProjectileAttack(bool prepareAttack)

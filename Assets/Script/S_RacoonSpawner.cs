@@ -29,10 +29,14 @@ public class S_RacoonSpawner : MonoBehaviour
     
     [SerializeField] public int totalOfRacoonToSpawn = 10;
     
+    private int totalOfRacoon = 0;
+    
     
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     private void Start()
     {
+        totalOfRacoon =  totalOfRacoonToSpawn;
+        
         CheckRacoonSpawnTypePercentile();
         
         SpawnRacoon();
@@ -96,6 +100,15 @@ public class S_RacoonSpawner : MonoBehaviour
                 return;
             }
             currentSpawnPercentile += RacoonsType[i].SpawnPercentile;
+        }
+    }
+
+    public void RemoveRacoonForWin()
+    {
+        totalOfRacoon -= 1;
+        if (totalOfRacoon <= 0)
+        {
+            print("Make player win by defeating all racoons");
         }
     }
 }

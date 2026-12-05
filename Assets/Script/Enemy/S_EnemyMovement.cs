@@ -4,6 +4,9 @@ using UnityEngine.AI;
 
 public class S_EnemyMovement : MonoBehaviour
 {
+    [SerializeField] public S_RacoonSpawner _racoonSpawner;
+    [SerializeField] public Collider _racoonCollider;
+    
     [SerializeField] public GameObject nearestTrash;
     [SerializeField] public Transform extractionPoint;
     [SerializeField] public float trashRummaging;
@@ -28,6 +31,7 @@ public class S_EnemyMovement : MonoBehaviour
         _agent = GetComponent<NavMeshAgent>();
         _rigidbody = GetComponent<Rigidbody>();
         _rigidbody.freezeRotation = true;
+        _racoonCollider = GetComponent<Collider>();
     }
 
     // Update is called once per frame
@@ -110,6 +114,17 @@ public class S_EnemyMovement : MonoBehaviour
     {
         _agent.isStopped = false;
         enemyState = keptEnemyState;
+    }
+
+
+    public void TakeKnockBack(Transform knockBackSource)
+    {
+        _agent.isStopped = false;
+        Vector3 dir = (transform.position - knockBackSource.position).normalized;
+        _rigidbody.AddForce(dir, ForceMode.Impulse);
+        _racoonSpawner.RemoveRacoonForWin();
+        _racoonCollider.enabled = false;
+        Destroy(gameObject, 3);
     }
 }
 
