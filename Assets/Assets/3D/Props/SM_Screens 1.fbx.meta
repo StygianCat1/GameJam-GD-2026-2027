@@ -1,9 +1,19 @@
 fileFormatVersion: 2
-guid: 995b31cb80388664990cce43a2cf7112
+guid: e1326163aaf417746bc1508bffb14517
 ModelImporter:
   serializedVersion: 22200
   internalIDToNameTable: []
-  externalObjects: {}
+  externalObjects:
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_Plastic
+    second: {fileID: 2100000, guid: 4ed77878d4fe5f34abdb73abce3a61d3, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_Screen_01
+    second: {fileID: 2100000, guid: b7e2042088bc2d44ab256a278279165b, type: 2}
   materials:
     materialImportMode: 2
     materialName: 0
