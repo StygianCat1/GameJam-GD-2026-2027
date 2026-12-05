@@ -389,6 +389,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   mixer: {fileID: 24100000, guid: 575eb46bbb053fc40822a6c8e5707747, type: 2}
   volumeSlider: {fileID: 866243899}
+  MusicVolumeSlider: {fileID: 474939383}
+  SFXVolumeSlider: {fileID: 533952095}
 --- !u!1 &343547315
 GameObject:
   m_ObjectHideFlags: 0
