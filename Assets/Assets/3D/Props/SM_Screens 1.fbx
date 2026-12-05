@@ -9,10 +9,10 @@ FBXHeaderExtension:  {
 		Year: 2026
 		Month: 12
 		Day: 5
-		Hour: 15
-		Minute: 47
-		Second: 48
-		Millisecond: 740
+		Hour: 21
+		Minute: 39
+		Second: 27
+		Millisecond: 562
 	}
 	Creator: "FBX SDK/FBX Plugins version 2020.3.9"
 	SceneInfo: "SceneInfo::GlobalInfo", "UserData" {
@@ -34,13 +34,13 @@ FBXHeaderExtension:  {
 			P: "Original|ApplicationVendor", "KString", "", "", "Autodesk"
 			P: "Original|ApplicationName", "KString", "", "", "Maya"
 			P: "Original|ApplicationVersion", "KString", "", "", "2026"
-			P: "Original|DateTime_GMT", "DateTime", "", "", "05/12/2026 14:47:48.739"
+			P: "Original|DateTime_GMT", "DateTime", "", "", "05/12/2026 20:39:27.560"
 			P: "Original|FileName", "KString", "", "", "C:\Users\ManonLEBERT\Desktop\Perso\GAme Jam\FBX\SM_Screens.fbx"
 			P: "LastSaved", "Compound", "", ""
 			P: "LastSaved|ApplicationVendor", "KString", "", "", "Autodesk"
 			P: "LastSaved|ApplicationName", "KString", "", "", "Maya"
 			P: "LastSaved|ApplicationVersion", "KString", "", "", "2026"
-			P: "LastSaved|DateTime_GMT", "DateTime", "", "", "05/12/2026 14:47:48.739"
+			P: "LastSaved|DateTime_GMT", "DateTime", "", "", "05/12/2026 20:39:27.560"
 			P: "Original|ApplicationActiveProject", "KString", "", "", "C:\Users\ManonLEBERT\Documents\maya\projects\default"
 			P: "Original|ApplicationNativeFile", "KString", "", "", "C:\Users\ManonLEBERT\Desktop\Perso\GAme Jam\Museum.ma"
 		}
@@ -77,7 +77,7 @@ GlobalSettings:  {
 
 Documents:  {
 	Count: 1
-	Document: 1892443579104, "", "Scene" {
+	Document: 3062344931152, "", "Scene" {
 		Properties70:  {
 			P: "SourceObject", "object", "", ""
 			P: "ActiveAnimStackName", "KString", "", "", "Take 001"
@@ -97,7 +97,7 @@ References:  {
 
 Definitions:  {
 	Version: 100
-	Count: 9
+	Count: 10
 	ObjectType: "GlobalSettings" {
 		Count: 1
 	}
@@ -115,7 +115,7 @@ Definitions:  {
 		}
 	}
 	ObjectType: "Material" {
-		Count: 6
+		Count: 7
 		PropertyTemplate: "FbxSurfaceLambert" {
 			Properties70:  {
 				P: "ShadingModel", "KString", "", "", "Lambert"
@@ -222,7 +222,7 @@ Definitions:  {
 ;------------------------------------------------------------------
 
 Objects:  {
-	Geometry: 1893273824816, "Geometry::", "Mesh" {
+	Geometry: 3062922591520, "Geometry::", "Mesh" {
 		Vertices: *612 {
 			a: 49.529914855957,64.681640625,0.0292739868164062,137.164215087891,61.4984283447266,-25.6830177307129,47.6828193664551,113.984664916992,-12.3698768615723,135.317123413086,110.801467895508,-38.0821647644043,46.3987083435059,112.870574951172,-16.6085529327393,134.033004760742,109.687377929688,-42.3208427429199,48.2458038330078,63.5675506591797,-4.20940399169922,135.880096435547,60.3843383789062,-29.9216938018799,48.8144912719727,110.937225341797,-16.8322563171387,131.755706787109,107.924499511719,-41.1675796508789,133.464324951172,62.3176879882812,-29.6979866027832,50.5231094360352,65.3304138183594,-5.36266708374023,49.1121482849121,111.19548034668,-15.8497276306152,132.053359985352,108.182739257812,-40.1850509643555,133.761978149414,62.575927734375,-28.7154579162598,50.8207664489746,65.5886688232422,-4.38013648986816,49.8352127075195,8.86799621582031,-0.207653045654297,137.060577392578,8.86799621582031,-27.4613304138184,49.8352127075195,59.7397918701172,-0.207653045654297,137.060577392578,59.7397918701172,-27.4613304138184,48.4732131958008,59.7397918701172,-4.56672286987305,135.698577880859,59.7397918701172,-31.8204002380371,48.4732131958008,8.86799621582031,-4.56672286987305,135.698577880859,8.86799621582031,-31.8204002380371,50.8088035583496,57.8328704833984,-5.29648208618164,133.362976074219,57.8328704833984,-31.0906410217285,133.362976074219,10.7749481201172,-31.0906410217285,50.8088035583496,10.7749481201172,-5.29648208618164,51.1245193481445,57.8328704833984,-4.28604125976562,133.678695678711,57.8328704833984,-30.0802040100098,133.678695678711,10.7749481201172,-30.0802040100098,51.1245193481445,10.7749481201172,-4.28604125976562,109.957077026367,8.86799621582031,-18.9928092956543,76.9387054443359,8.86799621582031,-8.67617607116699,76.9387054443359,59.7397918701172,-8.67617607116699,109.957077026367,59.7397918701172,-18.9928092956543,75.5767059326172,59.7397918701172,-13.0352458953857,108.595077514648,59.7397918701172,-23.3518772125244,75.5767059326172,57.8328704833984,-13.0352458953857,108.595077514648,57.8328704833984,-23.3518772125244,
 75.8924255371094,57.8328704833984,-12.0248069763184,108.910789489746,57.8328704833984,-22.341438293457,75.8924255371094,10.7749481201172,-12.0248069763184,108.910789489746,10.7749481201172,-22.341438293457,75.5767059326172,10.7749481201172,-13.0352458953857,108.595077514648,10.7749481201172,-23.3518772125244,75.5767059326172,8.86799621582031,-13.0352458953857,108.595077514648,8.86799621582031,-23.3518772125244,109.957077026367,-0.917526245117188,-18.9928092956543,76.9387054443359,-0.917526245117188,-8.67617607116699,75.5767059326172,-0.917526245117188,-13.0352458953857,108.595077514648,-0.917526245117188,-23.3518772125244,109.957069396973,3.05671691894531,-18.9928073883057,108.595069885254,3.05671691894531,-23.3518753051758,75.5767135620117,3.05671691894531,-13.0352458953857,76.9387130737305,3.05671691894531,-8.67617797851562,106.939254760742,-0.1016845703125,-28.6513156890869,73.9208984375,-0.1016845703125,-18.3346862792969,106.939262390137,-0.917526245117188,-28.6513175964355,73.9208908081055,-0.917526245117188,-18.3346843719482,115.669296264648,0,-20.7775993347168,114.30729675293,0,-25.1366691589355,115.669296264648,-0.917526245117188,-20.7775993347168,114.307304382324,-0.917526245117188,-25.1366691589355,69.8644866943359,0,-11.2504539489746,71.2264862060547,0,-6.89138412475586,69.8644866943359,-0.917526245117188,-11.2504539489746,71.2264785766602,-0.917526245117188,-6.89138412475586,-45.0881500244141,8.86799621582031,0,46.2957916259766,8.86799621582031,0,-45.0881500244141,59.7397918701172,0,46.2957916259766,59.7397918701172,0,-45.0881500244141,59.7397918701172,-4.56689453125,46.2957916259766,59.7397918701172,-4.56689453125,-45.0881500244141,8.86799621582031,-4.56689453125,46.2957916259766,8.86799621582031,-4.56689453125,-42.6412086486816,57.8328704833984,-4.56689453125,43.8488502502441,57.8328704833984,-4.56689453125,43.8488502502441,10.7749481201172,-4.56689453125,-42.6412086486816,10.7749481201172,-4.56689453125,-42.6412086486816,57.8328704833984,-3.50828170776367,43.8488502502441,57.8328704833984,-3.50828170776367,
@@ -359,7 +359,7 @@ Objects:  {
 			MappingInformationType: "ByPolygon"
 			ReferenceInformationType: "IndexToDirect"
 			Materials: *192 {
-				a: 0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,1,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2,0,0,0,0,2,0,0,0,0,0,0,0,0,0,2,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,3,0,0,0,0,0,0,0,0,0,0,0,0,0,4,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,5,0,0,0,0,5,0,0,0,0,0,0,0,0,0,5,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+				a: 0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2,0,0,0,0,2,0,0,0,0,0,0,0,0,0,2,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,3,0,0,0,0,3,0,0,0,0,0,0,0,0,0,3,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,4,0,0,0,0,0,0,0,0,0,0,0,0,0,5,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,6,0,0,0,0,6,0,0,0,0,0,0,0,0,0,6,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
 			} 
 		}
 		Layer: 0 {
@@ -390,7 +390,7 @@ Objects:  {
 			}
 		}
 	}
-	Model: 1891833489584, "Model::Screens", "Mesh" {
+	Model: 3062358024192, "Model::Screens", "Mesh" {
 		Version: 232
 		Properties70:  {
 			P: "RotationPivot", "Vector3D", "Vector", "",0,56.5335693359375,-20.3942546844482
@@ -404,7 +404,7 @@ Objects:  {
 		Shading: T
 		Culling: "CullingOff"
 	}
-	Material: 1893271709888, "Material::M_Plastic", "" {
+	Material: 3061448773824, "Material::M_Plastic", "" {
 		Version: 102
 		ShadingModel: "lambert"
 		MultiLayer: 0
@@ -419,7 +419,28 @@ Objects:  {
 			P: "Opacity", "double", "Number", "",1
 		}
 	}
-	Material: 1893273849440, "Material::M_Screen_01", "" {
+	Material: 3061409462832, "Material::M_Screen_01", "" {
+		Version: 102
+		ShadingModel: "phong"
+		MultiLayer: 0
+		Properties70:  {
+			P: "AmbientColor", "Color", "", "A",0,0,0
+			P: "DiffuseColor", "Color", "", "A",1,1,1
+			P: "DiffuseFactor", "Number", "", "A",0.800000011920929
+			P: "TransparencyFactor", "Number", "", "A",1
+			P: "SpecularColor", "Color", "", "A",0.5,0.5,0.5
+			P: "ShininessExponent", "Number", "", "A",6.31179093816824
+			P: "ReflectionFactor", "Number", "", "A",0.5
+			P: "Emissive", "Vector3D", "Vector", "",0,0,0
+			P: "Ambient", "Vector3D", "Vector", "",0,0,0
+			P: "Diffuse", "Vector3D", "Vector", "",0.800000011920929,0.800000011920929,0.800000011920929
+			P: "Specular", "Vector3D", "Vector", "",0.5,0.5,0.5
+			P: "Shininess", "double", "Number", "",6.31179093816824
+			P: "Opacity", "double", "Number", "",1
+			P: "Reflectivity", "double", "Number", "",0
+		}
+	}
+	Material: 3061409463312, "Material::M_Screen_04", "" {
 		Version: 102
 		ShadingModel: "phong"
 		MultiLayer: 0
@@ -440,13 +461,13 @@ Objects:  {
 			P: "Reflectivity", "double", "Number", "",0
 		}
 	}
-	Material: 1893273855680, "Material::M_Screen_02", "" {
+	Material: 3061409465712, "Material::M_Screen_05", "" {
 		Version: 102
 		ShadingModel: "phong"
 		MultiLayer: 0
 		Properties70:  {
 			P: "AmbientColor", "Color", "", "A",0,0,0
-			P: "DiffuseColor", "Color", "", "A",0.5,0.5,0.5
+			P: "DiffuseColor", "Color", "", "A",0.141935482621193,0.141935482621193,0.141935482621193
 			P: "DiffuseFactor", "Number", "", "A",0.800000011920929
 			P: "TransparencyFactor", "Number", "", "A",1
 			P: "SpecularColor", "Color", "", "A",0.5,0.5,0.5
@@ -454,20 +475,20 @@ Objects:  {
 			P: "ReflectionFactor", "Number", "", "A",0.5
 			P: "Emissive", "Vector3D", "Vector", "",0,0,0
 			P: "Ambient", "Vector3D", "Vector", "",0,0,0
-			P: "Diffuse", "Vector3D", "Vector", "",0.400000005960464,0.400000005960464,0.400000005960464
+			P: "Diffuse", "Vector3D", "Vector", "",0.113548387788957,0.113548387788957,0.113548387788957
 			P: "Specular", "Vector3D", "Vector", "",0.5,0.5,0.5
 			P: "Shininess", "double", "Number", "",6.31179093816824
 			P: "Opacity", "double", "Number", "",1
 			P: "Reflectivity", "double", "Number", "",0
 		}
 	}
-	Material: 1893273852320, "Material::M_Screen_05", "" {
+	Material: 3061409464272, "Material::M_Screen_02", "" {
 		Version: 102
 		ShadingModel: "phong"
 		MultiLayer: 0
 		Properties70:  {
 			P: "AmbientColor", "Color", "", "A",0,0,0
-			P: "DiffuseColor", "Color", "", "A",0.5,0.5,0.5
+			P: "DiffuseColor", "Color", "", "A",0.0897435918450356,0.0897435918450356,0.0897435918450356
 			P: "DiffuseFactor", "Number", "", "A",0.800000011920929
 			P: "TransparencyFactor", "Number", "", "A",1
 			P: "SpecularColor", "Color", "", "A",0.5,0.5,0.5
@@ -475,20 +496,20 @@ Objects:  {
 			P: "ReflectionFactor", "Number", "", "A",0.5
 			P: "Emissive", "Vector3D", "Vector", "",0,0,0
 			P: "Ambient", "Vector3D", "Vector", "",0,0,0
-			P: "Diffuse", "Vector3D", "Vector", "",0.400000005960464,0.400000005960464,0.400000005960464
+			P: "Diffuse", "Vector3D", "Vector", "",0.0717948745458554,0.0717948745458554,0.0717948745458554
 			P: "Specular", "Vector3D", "Vector", "",0.5,0.5,0.5
 			P: "Shininess", "double", "Number", "",6.31179093816824
 			P: "Opacity", "double", "Number", "",1
 			P: "Reflectivity", "double", "Number", "",0
 		}
 	}
-	Material: 1893273849920, "Material::M_Screen_04", "" {
+	Material: 3061409466192, "Material::M_Screen_03", "" {
 		Version: 102
 		ShadingModel: "phong"
 		MultiLayer: 0
 		Properties70:  {
 			P: "AmbientColor", "Color", "", "A",0,0,0
-			P: "DiffuseColor", "Color", "", "A",0.5,0.5,0.5
+			P: "DiffuseColor", "Color", "", "A",0.121794871985912,0.121794871985912,0.121794871985912
 			P: "DiffuseFactor", "Number", "", "A",0.800000011920929
 			P: "TransparencyFactor", "Number", "", "A",1
 			P: "SpecularColor", "Color", "", "A",0.5,0.5,0.5
@@ -496,20 +517,20 @@ Objects:  {
 			P: "ReflectionFactor", "Number", "", "A",0.5
 			P: "Emissive", "Vector3D", "Vector", "",0,0,0
 			P: "Ambient", "Vector3D", "Vector", "",0,0,0
-			P: "Diffuse", "Vector3D", "Vector", "",0.400000005960464,0.400000005960464,0.400000005960464
+			P: "Diffuse", "Vector3D", "Vector", "",0.0974358990406379,0.0974358990406379,0.0974358990406379
 			P: "Specular", "Vector3D", "Vector", "",0.5,0.5,0.5
 			P: "Shininess", "double", "Number", "",6.31179093816824
 			P: "Opacity", "double", "Number", "",1
 			P: "Reflectivity", "double", "Number", "",0
 		}
 	}
-	Material: 1893273851840, "Material::M_Screen_03", "" {
+	Material: 3061409466672, "Material::M_Screen_06", "" {
 		Version: 102
 		ShadingModel: "phong"
 		MultiLayer: 0
 		Properties70:  {
 			P: "AmbientColor", "Color", "", "A",0,0,0
-			P: "DiffuseColor", "Color", "", "A",0.5,0.5,0.5
+			P: "DiffuseColor", "Color", "", "A",0,0,0
 			P: "DiffuseFactor", "Number", "", "A",0.800000011920929
 			P: "TransparencyFactor", "Number", "", "A",1
 			P: "SpecularColor", "Color", "", "A",0.5,0.5,0.5
@@ -517,7 +538,7 @@ Objects:  {
 			P: "ReflectionFactor", "Number", "", "A",0.5
 			P: "Emissive", "Vector3D", "Vector", "",0,0,0
 			P: "Ambient", "Vector3D", "Vector", "",0,0,0
-			P: "Diffuse", "Vector3D", "Vector", "",0.400000005960464,0.400000005960464,0.400000005960464
+			P: "Diffuse", "Vector3D", "Vector", "",0,0,0
 			P: "Specular", "Vector3D", "Vector", "",0.5,0.5,0.5
 			P: "Shininess", "double", "Number", "",6.31179093816824
 			P: "Opacity", "double", "Number", "",1
@@ -532,26 +553,29 @@ Objects:  {
 Connections:  {
 	
 	;Model::Screens, Model::RootNode
-	C: "OO",1891833489584,0
+	C: "OO",3062358024192,0
 	
 	;Geometry::, Model::Screens
-	C: "OO",1893273824816,1891833489584
+	C: "OO",3062922591520,3062358024192
 	
 	;Material::M_Plastic, Model::Screens
-	C: "OO",1893271709888,1891833489584
+	C: "OO",3061448773824,3062358024192
 	
 	;Material::M_Screen_01, Model::Screens
-	C: "OO",1893273849440,1891833489584
-	
-	;Material::M_Screen_02, Model::Screens
-	C: "OO",1893273855680,1891833489584
-	
-	;Material::M_Screen_05, Model::Screens
-	C: "OO",1893273852320,1891833489584
+	C: "OO",3061409462832,3062358024192
 	
 	;Material::M_Screen_04, Model::Screens
-	C: "OO",1893273849920,1891833489584
+	C: "OO",3061409463312,3062358024192
+	
+	;Material::M_Screen_05, Model::Screens
+	C: "OO",3061409465712,3062358024192
+	
+	;Material::M_Screen_02, Model::Screens
+	C: "OO",3061409464272,3062358024192
 	
 	;Material::M_Screen_03, Model::Screens
-	C: "OO",1893273851840,1891833489584
+	C: "OO",3061409466192,3062358024192
+	
+	;Material::M_Screen_06, Model::Screens
+	C: "OO",3061409466672,3062358024192
 }
