@@ -3,7 +3,17 @@ guid: e9c0b0f7f702f9949801ef92095d47de
 ModelImporter:
   serializedVersion: 22200
   internalIDToNameTable: []
-  externalObjects: {}
+  externalObjects:
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: BigSlime1
+    second: {fileID: 2100000, guid: b3fc9a3f54fd145458f000b632ba1974, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: SmallSlime1
+    second: {fileID: 2100000, guid: 13ca8274c2ebded45985deca37d4b13a, type: 2}
   materials:
     materialImportMode: 2
     materialName: 0

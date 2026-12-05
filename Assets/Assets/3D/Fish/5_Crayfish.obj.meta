@@ -3,7 +3,12 @@ guid: a339d788ccb86a9458d67b9a2b89758f
 ModelImporter:
   serializedVersion: 22200
   internalIDToNameTable: []
-  externalObjects: {}
+  externalObjects:
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: CrayfishMat
+    second: {fileID: 2100000, guid: f062c07d85e08414f966743f969f286e, type: 2}
   materials:
     materialImportMode: 2
     materialName: 0

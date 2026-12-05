@@ -3,7 +3,12 @@ guid: e057e9e50ebe61d4e9ff9e6f13189e9c
 ModelImporter:
   serializedVersion: 22200
   internalIDToNameTable: []
-  externalObjects: {}
+  externalObjects:
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: RiverOtter_MeshMat
+    second: {fileID: 2100000, guid: 33b799d1574fdb044b0d593fd2a79c41, type: 2}
   materials:
     materialImportMode: 2
     materialName: 0

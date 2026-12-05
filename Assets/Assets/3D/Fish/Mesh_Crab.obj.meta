@@ -3,7 +3,12 @@ guid: 8de68a66d59e2c946a40d8a6c3ee2a54
 ModelImporter:
   serializedVersion: 22200
   internalIDToNameTable: []
-  externalObjects: {}
+  externalObjects:
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Geo_CrabMat
+    second: {fileID: 2100000, guid: b62f207f84181334fb3f182e46e8b495, type: 2}
   materials:
     materialImportMode: 2
     materialName: 0

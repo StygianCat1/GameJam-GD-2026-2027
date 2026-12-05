@@ -3,7 +3,12 @@ guid: ab4c4a53ddb07824fb2eb2d5fcdd0326
 ModelImporter:
   serializedVersion: 22200
   internalIDToNameTable: []
-  externalObjects: {}
+  externalObjects:
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Geo_RamMat
+    second: {fileID: 2100000, guid: 47fc0c4be18da284e89747062b32212f, type: 2}
   materials:
     materialImportMode: 2
     materialName: 0

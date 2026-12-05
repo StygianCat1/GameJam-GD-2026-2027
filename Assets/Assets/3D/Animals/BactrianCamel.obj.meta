@@ -3,7 +3,12 @@ guid: 45d65fdd1c1dfce4fa7e155666625683
 ModelImporter:
   serializedVersion: 22200
   internalIDToNameTable: []
-  externalObjects: {}
+  externalObjects:
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: BactrianCamel_MeshMat
+    second: {fileID: 2100000, guid: 6671c1f5c94e20f468424395b720c26e, type: 2}
   materials:
     materialImportMode: 2
     materialName: 0

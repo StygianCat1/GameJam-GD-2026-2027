@@ -1,9 +1,14 @@
 fileFormatVersion: 2
-guid: 234bc959bf19a184f86b0499e273b273
+guid: 2ae51e5f9f2dc0140aeaebc9ae2bbb1a
 ModelImporter:
   serializedVersion: 22200
   internalIDToNameTable: []
-  externalObjects: {}
+  externalObjects:
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Cougar_meshMat
+    second: {fileID: 2100000, guid: db31ab0f3f5d33d40b30eb367c664b04, type: 2}
   materials:
     materialImportMode: 2
     materialName: 0

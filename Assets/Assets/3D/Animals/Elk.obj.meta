@@ -3,7 +3,12 @@ guid: cc72edbbfddbc274d81cac60964e045c
 ModelImporter:
   serializedVersion: 22200
   internalIDToNameTable: []
-  externalObjects: {}
+  externalObjects:
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Elk_meshMat
+    second: {fileID: 2100000, guid: 053160b32d835cb41a29ce90caf08b97, type: 2}
   materials:
     materialImportMode: 2
     materialName: 0

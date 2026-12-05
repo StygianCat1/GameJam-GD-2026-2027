@@ -3,7 +3,17 @@ guid: 5c921ed42862fd543860f624a6f78ea0
 ModelImporter:
   serializedVersion: 22200
   internalIDToNameTable: []
-  externalObjects: {}
+  externalObjects:
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_Or
+    second: {fileID: 2100000, guid: 0eb4234e270e9dd43a78ab4802d90345, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_Tissus
+    second: {fileID: 2100000, guid: 752e9ff504503f24d9362322bd49af09, type: 2}
   materials:
     materialImportMode: 2
     materialName: 0

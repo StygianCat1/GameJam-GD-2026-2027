@@ -3,7 +3,12 @@ guid: 6663e645c15ada046ba61c7ec754da3b
 ModelImporter:
   serializedVersion: 22200
   internalIDToNameTable: []
-  externalObjects: {}
+  externalObjects:
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Lion_meshMat
+    second: {fileID: 2100000, guid: bdad5667a9bad4740916604a8d0f2e48, type: 2}
   materials:
     materialImportMode: 2
     materialName: 0

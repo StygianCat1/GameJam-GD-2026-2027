@@ -3,7 +3,12 @@ guid: fe1210496de7b804485244edd0b4ba7e
 ModelImporter:
   serializedVersion: 22200
   internalIDToNameTable: []
-  externalObjects: {}
+  externalObjects:
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: EelMat
+    second: {fileID: 2100000, guid: 7c3a94437bb96124b85c33c5bd87b46b, type: 2}
   materials:
     materialImportMode: 2
     materialName: 0

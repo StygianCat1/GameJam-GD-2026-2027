@@ -3,7 +3,12 @@ guid: 17bd54718a9cc2a47bae50940d0bb4bd
 ModelImporter:
   serializedVersion: 22200
   internalIDToNameTable: []
-  externalObjects: {}
+  externalObjects:
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Geo_GoldfishMat
+    second: {fileID: 2100000, guid: e6d98ffc66fe22546a987b75741d4d01, type: 2}
   materials:
     materialImportMode: 2
     materialName: 0

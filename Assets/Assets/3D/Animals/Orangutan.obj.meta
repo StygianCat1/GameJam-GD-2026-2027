@@ -3,7 +3,12 @@ guid: 032724e1e7ee4b947a78f8d794ac957c
 ModelImporter:
   serializedVersion: 22200
   internalIDToNameTable: []
-  externalObjects: {}
+  externalObjects:
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Orangutan_Cube.008_MaterialMat
+    second: {fileID: 2100000, guid: ca589c195bb6fcd4e990325fc3bfdfbf, type: 2}
   materials:
     materialImportMode: 2
     materialName: 0
