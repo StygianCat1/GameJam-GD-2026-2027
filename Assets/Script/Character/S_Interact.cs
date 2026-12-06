@@ -2,6 +2,7 @@ using System;
 using Script.OtherThing;
 using TMPro;
 using UnityEngine;
+using UnityEngine.InputSystem;
 
 public class S_Interact : MonoBehaviour
 {
@@ -14,11 +15,11 @@ public class S_Interact : MonoBehaviour
     private I_Interact currentTargetedInteractable;
     
     
-    // Update is called once per frame
+    
     void Update()
     {
         UpdateCurrentInteractable();
-        //UpdateInteractionText();
+        UpdateInteractionText();
     }
 
     private void UpdateCurrentInteractable()
@@ -42,8 +43,12 @@ public class S_Interact : MonoBehaviour
 
     public void Interact()
     {
-        print("aled");
-        currentTargetedInteractable?.Interact();   
+
+        if (Keyboard.current.eKey.wasPressedThisFrame && currentTargetedInteractable != null)
+        {
+            print("aled");
+            currentTargetedInteractable?.Interact();    
+        }
     }
     
 }
