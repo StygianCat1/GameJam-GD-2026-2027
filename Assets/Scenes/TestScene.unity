@@ -350,14 +350,14 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
-    - target: {fileID: -2639314411933194172, guid: cde5b93c5060af54c90df86ca2605e3f, type: 3}
-      propertyPath: jumpForce
-      value: 5
-      objectReference: {fileID: 0}
     - target: {fileID: 1594450641548794144, guid: cde5b93c5060af54c90df86ca2605e3f, type: 3}
       propertyPath: m_Name
       value: Player
       objectReference: {fileID: 0}
+    - target: {fileID: 2102807998466500869, guid: cde5b93c5060af54c90df86ca2605e3f, type: 3}
+      propertyPath: pauseMenu
+      value: 
+      objectReference: {fileID: 499156249}
     - target: {fileID: 4618433286273698023, guid: cde5b93c5060af54c90df86ca2605e3f, type: 3}
       propertyPath: m_LocalPosition.x
       value: 0
@@ -398,20 +398,24 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 5991280352684596720, guid: cde5b93c5060af54c90df86ca2605e3f, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents:
     - targetCorrespondingSourceObject: {fileID: 1594450641548794144, guid: cde5b93c5060af54c90df86ca2605e3f, type: 3}
-      insertIndex: 11
-      addedObject: {fileID: 664137587}
+      insertIndex: 10
+      addedObject: {fileID: 664137600}
   m_SourcePrefab: {fileID: 100100000, guid: cde5b93c5060af54c90df86ca2605e3f, type: 3}
 --- !u!1 &664137586 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 1594450641548794144, guid: cde5b93c5060af54c90df86ca2605e3f, type: 3}
   m_PrefabInstance: {fileID: 664137585}
   m_PrefabAsset: {fileID: 0}
---- !u!114 &664137587
+--- !u!114 &664137600
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -420,10 +424,10 @@ MonoBehaviour:
   m_GameObject: {fileID: 664137586}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 6cab81e5c4dd1464db95eaa182a8961f, type: 3}
+  m_Script: {fileID: 11500000, guid: 2f3f73d3cc48b604991efa678f171eb8, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  pauseMenu: {fileID: 499156249}
+  meleeAttackPart: {fileID: 1041502502}
 --- !u!1 &709684792
 GameObject:
   m_ObjectHideFlags: 0
@@ -678,6 +682,11 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &1041502502 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 5991280352684596720, guid: cde5b93c5060af54c90df86ca2605e3f, type: 3}
+  m_PrefabInstance: {fileID: 664137585}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &1201874341
 GameObject:
   m_ObjectHideFlags: 0
@@ -1181,7 +1190,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 1957962466937022140, guid: e761d3709e4814c469655272467c8fbf, type: 3}
       propertyPath: totalOfRacoonToSpawn
-      value: 1
+      value: 2
       objectReference: {fileID: 0}
     - target: {fileID: 1957962466937022140, guid: e761d3709e4814c469655272467c8fbf, type: 3}
       propertyPath: Spawners.Array.data[0].canSpawnHere

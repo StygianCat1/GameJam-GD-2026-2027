@@ -23,6 +23,7 @@ public class S_EnemyMovement : MonoBehaviour
     private E_EnemyState keptEnemyState;
     private float trashCounter;
     private float normalSpeed;
+    private bool stopEverything;
     
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
@@ -37,6 +38,7 @@ public class S_EnemyMovement : MonoBehaviour
     // Update is called once per frame
     void Update()
     {
+        if(stopEverything){ return;}
         
         if (enemyState == E_EnemyState.Stun) { return; }
         if (enemyState == E_EnemyState.FleeCharacter) { return; }
@@ -119,12 +121,13 @@ public class S_EnemyMovement : MonoBehaviour
 
     public void TakeKnockBack(Transform knockBackSource)
     {
-        _agent.isStopped = false;
-        Vector3 dir = (transform.position - knockBackSource.position).normalized;
-        _rigidbody.AddForce(dir, ForceMode.Impulse);
-        _racoonSpawner.RemoveRacoonForWin();
+        stopEverything = true;
+        _agent.enabled = false;
+        Vector3 dir = (transform.position - knockBackSource.position).normalized + Vector3.up;
+        _rigidbody.AddForce(dir * 70, ForceMode.Impulse);
         _racoonCollider.enabled = false;
-        Destroy(gameObject, 3);
+        _racoonSpawner.RemoveRacoonForWin();
+        Destroy(gameObject, 2);
     }
 }
 
