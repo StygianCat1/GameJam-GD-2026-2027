@@ -1202,11 +1202,19 @@ PrefabInstance:
     - target: {fileID: 1957962466937022140, guid: e761d3709e4814c469655272467c8fbf, type: 3}
       propertyPath: RacoonsType.Array.data[0].RacoonPrefab
       value: 
-      objectReference: {fileID: 3247113442703553184, guid: f534ff637901fc9498d6d97f7a4b8fa8, type: 3}
+      objectReference: {fileID: 3247113442703553184, guid: e587a911aaa5c58408cea66edbb12151, type: 3}
     - target: {fileID: 1957962466937022140, guid: e761d3709e4814c469655272467c8fbf, type: 3}
       propertyPath: RacoonsType.Array.data[1].RacoonPrefab
       value: 
-      objectReference: {fileID: 3247113442703553184, guid: f534ff637901fc9498d6d97f7a4b8fa8, type: 3}
+      objectReference: {fileID: 3247113442703553184, guid: 54e1ae4c48e87644391f9af4c46bea12, type: 3}
+    - target: {fileID: 1957962466937022140, guid: e761d3709e4814c469655272467c8fbf, type: 3}
+      propertyPath: RacoonsType.Array.data[0].SpawnPercentile
+      value: 70
+      objectReference: {fileID: 0}
+    - target: {fileID: 1957962466937022140, guid: e761d3709e4814c469655272467c8fbf, type: 3}
+      propertyPath: RacoonsType.Array.data[1].SpawnPercentile
+      value: 30
+      objectReference: {fileID: 0}
     - target: {fileID: 1957962466937022140, guid: e761d3709e4814c469655272467c8fbf, type: 3}
       propertyPath: Spawners.Array.data[0].RacoonSpawnerGameObject
       value: 

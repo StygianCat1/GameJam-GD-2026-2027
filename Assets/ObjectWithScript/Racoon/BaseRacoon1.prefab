@@ -19,7 +19,7 @@ GameObject:
   - component: {fileID: 884447847211795649}
   - component: {fileID: -8917900996641898858}
   m_Layer: 0
-  m_Name: Enemy
+  m_Name: BaseRacoon1
   m_TagString: Enemy
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -191,11 +191,13 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: a4f6d521eaece6c4aaa84bec296df069, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  _racoonSpawner: {fileID: 0}
+  _racoonCollider: {fileID: 0}
   nearestTrash: {fileID: 0}
   extractionPoint: {fileID: 0}
   trashRummaging: 5
   stunTime: 3
-  fleeSpeed: 8
+  fleeSpeed: 7
   fleeDuration: 3
 --- !u!114 &884447847211795649
 MonoBehaviour:
