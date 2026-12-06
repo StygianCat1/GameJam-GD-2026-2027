@@ -25,6 +25,13 @@ public class S_EnemyMovement : MonoBehaviour
     private float normalSpeed;
     private bool stopEverything;
     
+    [SerializeField] AudioSource footStep;
+    [SerializeField] AudioSource died;
+    
+    [SerializeField] private AudioClip stepSound;
+    [SerializeField] private AudioClip deathSound;
+    
+    
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
@@ -48,6 +55,8 @@ public class S_EnemyMovement : MonoBehaviour
         
         
         MovementToTrash();
+        
+        PlayStepSound();
     }
 
     private void MovementToTrash()
@@ -130,12 +139,26 @@ public class S_EnemyMovement : MonoBehaviour
         Destroy(gameObject, 1);
     }
 
+    public void PlayDeathSound()
+    {
+        AudioSource.PlayClipAtPoint(deathSound, transform.position);
+    }
+    
+    public void PlayStepSound()
+    {
+        AudioSource.PlayClipAtPoint(stepSound, transform.position);
+    }
+    
+    
+    
+
     public void TakeKnockBack(Transform knockBackSource)
     {
         stopEverything = true;
         _agent.enabled = false;
         Vector3 dir = (transform.position - knockBackSource.position).normalized + Vector3.up;
         _rigidbody.AddForce(dir * 70, ForceMode.Impulse);
+        PlayDeathSound();
         _racoonCollider.enabled = false;
         _racoonSpawner.RemoveRacoonForWin();
         Destroy(gameObject, 2);

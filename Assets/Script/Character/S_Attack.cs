@@ -5,6 +5,11 @@ public class S_Attack : MonoBehaviour
     private S_Boomerang _boomerang;
     private S_MeleeAttack _meleeAttack;
     
+   
+    [SerializeField] AudioSource kickHit;
+    [SerializeField] AudioClip kickSound;
+    
+    
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     private void Start()
     {
@@ -15,6 +20,7 @@ public class S_Attack : MonoBehaviour
     public void UseMeleeAttack()
     {
         _meleeAttack.MeleeAttackLaunch();
+        PlayStepSound();
     }
 
     public void UseProjectileAttack(bool prepareAttack)
@@ -26,5 +32,10 @@ public class S_Attack : MonoBehaviour
         }
 
         _boomerang.BoomerangLaunch();
+    }
+    
+    public void PlayStepSound()
+    {
+        AudioSource.PlayClipAtPoint(kickSound, transform.position);
     }
 }
