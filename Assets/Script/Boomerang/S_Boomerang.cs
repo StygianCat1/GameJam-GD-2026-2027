@@ -2,6 +2,7 @@ using UnityEngine;
 
 public class S_Boomerang : MonoBehaviour
 {
+    [SerializeField] public GameObject aimUI;
 
     [SerializeField] public GameObject boomerangToShow;
     [SerializeField] public GameObject boomerangToLaunch;
@@ -17,6 +18,7 @@ public class S_Boomerang : MonoBehaviour
     {
         if (canLaunchBoomerang)
         {
+            aimUI.SetActive(true);
             Time.timeScale = 0.8f;
             //Play movement where people aim with boomerang
             //Make sort of bullet time
@@ -31,6 +33,7 @@ public class S_Boomerang : MonoBehaviour
         {
             canLaunchBoomerang = false;
             boomerangToShow.SetActive(false);
+            aimUI.SetActive(false);
             Time.timeScale = 1f;
             GameObject boomerangRef = Instantiate(boomerangToLaunch, boomerangToShow.transform.position, transform.rotation);
             S_BoomerangMovement boomerangMovement = boomerangRef.GetComponent<S_BoomerangMovement>();
