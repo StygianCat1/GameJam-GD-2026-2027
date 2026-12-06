@@ -78,12 +78,12 @@ public class S_Movement : MonoBehaviour
     
     private void Movement()
     {
-        float moveX = _playerInput.movement.x * characterSpeed * Time.deltaTime;
-        float moveY = _playerInput.movement.y * characterSpeed *  Time.deltaTime;
+        float moveX = _playerInput.movement.x * characterSpeed;
+        float moveY = _playerInput.movement.y * characterSpeed;
         
         Vector3 movementDirection = new Vector3(moveX, 0.0f, moveY);
         
-        _rigidbody.AddForce(transform.TransformDirection(movementDirection.normalized * characterSpeed * currentSprintSpeedMultiplier), ForceMode.Force);
+        _rigidbody.AddForce(transform.TransformDirection(movementDirection.normalized * characterSpeed * currentSprintSpeedMultiplier * Time.deltaTime), ForceMode.Force);
     }
     
     public void Sprint(bool isSprinting)

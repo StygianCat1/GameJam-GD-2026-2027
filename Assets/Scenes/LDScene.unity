@@ -280635,6 +280635,10 @@ PrefabInstance:
       propertyPath: interactionText
       value: 
       objectReference: {fileID: 1813749317}
+    - target: {fileID: -2639314411933194172, guid: cde5b93c5060af54c90df86ca2605e3f, type: 3}
+      propertyPath: characterSpeed
+      value: 1500
+      objectReference: {fileID: 0}
     - target: {fileID: 1594450641548794144, guid: cde5b93c5060af54c90df86ca2605e3f, type: 3}
       propertyPath: m_Name
       value: Player
