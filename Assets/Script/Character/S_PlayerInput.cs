@@ -98,6 +98,7 @@ public class S_PlayerInput : MonoBehaviour
 
     private void Start()
     {
+        Time.timeScale = 1.0f;
         _playerMovements = GetComponent<S_Movement>();
         _playerInteract = GetComponent<S_Interact>();
         _playerAttack = GetComponent<S_Attack>();

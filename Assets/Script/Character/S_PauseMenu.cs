@@ -6,6 +6,6 @@ public class S_PauseMenu : MonoBehaviour
 
     public void OpenPauseManu()
     {
-        //pauseMenu.SetActive(true);
+        pauseMenu.SetActive(true);
     }
 }
