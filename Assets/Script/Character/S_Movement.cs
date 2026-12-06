@@ -78,8 +78,8 @@ public class S_Movement : MonoBehaviour
     
     private void Movement()
     {
-        float moveX = _playerInput.movement.x * characterSpeed;
-        float moveY = _playerInput.movement.y * characterSpeed;
+        float moveX = _playerInput.movement.x * characterSpeed * Time.deltaTime;
+        float moveY = _playerInput.movement.y * characterSpeed *  Time.deltaTime;
         
         Vector3 movementDirection = new Vector3(moveX, 0.0f, moveY);
         

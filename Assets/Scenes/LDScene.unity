@@ -280687,6 +280687,10 @@ PrefabInstance:
       propertyPath: aimUI
       value: 
       objectReference: {fileID: 608550755}
+    - target: {fileID: 5991280352684596720, guid: cde5b93c5060af54c90df86ca2605e3f, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 9164322240796288715, guid: cde5b93c5060af54c90df86ca2605e3f, type: 3}
       propertyPath: camComputer
       value: 
