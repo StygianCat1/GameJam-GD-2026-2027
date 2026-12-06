@@ -350,7 +350,7 @@ MonoBehaviour:
   _racoonCollider: {fileID: 0}
   nearestTrash: {fileID: 0}
   extractionPoint: {fileID: 0}
-  trashRummaging: 5
+  trashRummaging: 15
   stunTime: 3
   fleeSpeed: 7
   fleeDuration: 3
