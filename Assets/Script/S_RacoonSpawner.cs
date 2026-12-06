@@ -112,7 +112,8 @@ public class S_RacoonSpawner : MonoBehaviour
         if (totalOfRacoon <= 0)
         {
             print("Make player win by defeating all racoons");
-            HasWon();
+            Time.timeScale = 0.5f;
+            Invoke(nameof(HasWon), 1.0f);
         }
     }
 

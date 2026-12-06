@@ -352,11 +352,11 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: -2639314411933194172, guid: cde5b93c5060af54c90df86ca2605e3f, type: 3}
       propertyPath: mouseSensibilityAxisX
-      value: 2
+      value: 5
       objectReference: {fileID: 0}
     - target: {fileID: -2639314411933194172, guid: cde5b93c5060af54c90df86ca2605e3f, type: 3}
       propertyPath: mouseSensibilityAxisY
-      value: 2
+      value: 5
       objectReference: {fileID: 0}
     - target: {fileID: 1594450641548794144, guid: cde5b93c5060af54c90df86ca2605e3f, type: 3}
       propertyPath: m_Name
@@ -1365,6 +1365,10 @@ PrefabInstance:
     - target: {fileID: 8422933222205910638, guid: 49ea67d8d3493e34ebf949c33195281a, type: 3}
       propertyPath: m_Name
       value: EndMenu
+      objectReference: {fileID: 0}
+    - target: {fileID: 8422933222205910638, guid: 49ea67d8d3493e34ebf949c33195281a, type: 3}
+      propertyPath: m_IsActive
+      value: 0
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
