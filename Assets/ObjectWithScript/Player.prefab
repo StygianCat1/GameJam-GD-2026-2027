@@ -22,6 +22,7 @@ GameObject:
   - component: {fileID: 4778538112538559630}
   - component: {fileID: 2102807998466500869}
   - component: {fileID: 2360766379869739456}
+  - component: {fileID: 9164322240796288715}
   m_Layer: 0
   m_Name: Player
   m_TagString: Player
@@ -199,6 +200,7 @@ MonoBehaviour:
   launchAttackMelee: 0
   launchAttackProjectile: 0
   pause: 0
+  cameraManager: 0
 --- !u!114 &-2639314411933194172
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -212,8 +214,8 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   playerCamera: {fileID: 8098520479433645864}
-  mouseSensibilityAxisX: 0.1
-  mouseSensibilityAxisY: 0.1
+  mouseSensibilityAxisX: 3
+  mouseSensibilityAxisY: 3
   playerHeight: 2
   groundLayer:
     serializedVersion: 2
@@ -276,6 +278,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8b3addc57f4a5144485798a1919588ff, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  aimUI: {fileID: 0}
   boomerangToShow: {fileID: 7932990288462452214}
   boomerangToLaunch: {fileID: 8165951382317458592, guid: e73568756d684a54eb8dc8b49abf621f, type: 3}
   boomerangDistance: 15
@@ -314,6 +317,29 @@ MonoBehaviour:
   m_IgnoreFromBuild: 1
   m_ApplyToChildren: 1
   m_AffectedAgents: ffffffff
+--- !u!114 &9164322240796288715
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1594450641548794144}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 020e51547be6cfe4fa5da6a1886fb033, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  interactMessage: e
+  camComputer: {fileID: 0}
+  cameras:
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  currentCameraIndex: 0
 --- !u!1 &5991280352684596720
 GameObject:
   m_ObjectHideFlags: 0
