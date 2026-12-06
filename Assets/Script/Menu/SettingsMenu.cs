@@ -6,6 +6,8 @@ using System.Collections.Generic;
 
 public class SettingsMenu : MonoBehaviour
 {
+    [SerializeReference] public GameObject mainMenuRef;
+    
     public AudioMixer mixer;
     public Slider volumeSlider;
     public Slider MusicVolumeSlider;
@@ -18,6 +20,14 @@ public class SettingsMenu : MonoBehaviour
         SFXVolumeSlider.onValueChanged.AddListener(SetSFXVolume);
         LoadSettings();
     }
+    
+    public void returnToMainMenu()
+    {
+        mainMenuRef.SetActive(true);
+        gameObject.SetActive(false);
+    }
+    
+    
 
     void LoadSettings()
     {
