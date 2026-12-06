@@ -29,6 +29,8 @@ public class S_RacoonSpawner : MonoBehaviour
     
     [SerializeField] public int totalOfRacoonToSpawn = 10;
     
+    [SerializeField] public GameObject endMenuref;
+    
     private int totalOfRacoon = 0;
     
     
@@ -110,6 +112,14 @@ public class S_RacoonSpawner : MonoBehaviour
         if (totalOfRacoon <= 0)
         {
             print("Make player win by defeating all racoons");
+            HasWon();
         }
+    }
+
+    private void HasWon()
+    {
+        endMenuref.GetComponent<S_GameEndMenu>().hasWon = true;
+        endMenuref.SetActive(true);
+        
     }
 }
