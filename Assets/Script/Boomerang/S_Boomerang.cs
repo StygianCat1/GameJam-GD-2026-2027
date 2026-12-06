@@ -17,6 +17,7 @@ public class S_Boomerang : MonoBehaviour
     {
         if (canLaunchBoomerang)
         {
+            Time.timeScale = 0.8f;
             //Play movement where people aim with boomerang
             //Make sort of bullet time
             //Add aim crosshair
@@ -30,6 +31,7 @@ public class S_Boomerang : MonoBehaviour
         {
             canLaunchBoomerang = false;
             boomerangToShow.SetActive(false);
+            Time.timeScale = 1f;
             GameObject boomerangRef = Instantiate(boomerangToLaunch, boomerangToShow.transform.position, transform.rotation);
             S_BoomerangMovement boomerangMovement = boomerangRef.GetComponent<S_BoomerangMovement>();
             boomerangMovement.boomerangScript = this;

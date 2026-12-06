@@ -1207,7 +1207,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 1957962466937022140, guid: e761d3709e4814c469655272467c8fbf, type: 3}
       propertyPath: totalOfRacoonToSpawn
-      value: 3
+      value: 5
+      objectReference: {fileID: 0}
+    - target: {fileID: 1957962466937022140, guid: e761d3709e4814c469655272467c8fbf, type: 3}
+      propertyPath: RacoonsType.Array.size
+      value: 4
       objectReference: {fileID: 0}
     - target: {fileID: 1957962466937022140, guid: e761d3709e4814c469655272467c8fbf, type: 3}
       propertyPath: Spawners.Array.data[0].canSpawnHere
@@ -1228,17 +1232,41 @@ PrefabInstance:
     - target: {fileID: 1957962466937022140, guid: e761d3709e4814c469655272467c8fbf, type: 3}
       propertyPath: RacoonsType.Array.data[0].RacoonPrefab
       value: 
-      objectReference: {fileID: 3247113442703553184, guid: 452128eeb7198a741ac874afe1863298, type: 3}
+      objectReference: {fileID: 3247113442703553184, guid: e587a911aaa5c58408cea66edbb12151, type: 3}
     - target: {fileID: 1957962466937022140, guid: e761d3709e4814c469655272467c8fbf, type: 3}
       propertyPath: RacoonsType.Array.data[1].RacoonPrefab
+      value: 
+      objectReference: {fileID: 3247113442703553184, guid: 54e1ae4c48e87644391f9af4c46bea12, type: 3}
+    - target: {fileID: 1957962466937022140, guid: e761d3709e4814c469655272467c8fbf, type: 3}
+      propertyPath: RacoonsType.Array.data[2].RacoonPrefab
+      value: 
+      objectReference: {fileID: 3247113442703553184, guid: 4e76e15f6ad14fb4882cf1cbae7479af, type: 3}
+    - target: {fileID: 1957962466937022140, guid: e761d3709e4814c469655272467c8fbf, type: 3}
+      propertyPath: RacoonsType.Array.data[3].RacoonPrefab
+      value: 
+      objectReference: {fileID: 3247113442703553184, guid: 1c51e9651b9b159478cccea0bcf12a28, type: 3}
+    - target: {fileID: 1957962466937022140, guid: e761d3709e4814c469655272467c8fbf, type: 3}
+      propertyPath: RacoonsType.Array.data[4].RacoonPrefab
       value: 
       objectReference: {fileID: 3247113442703553184, guid: 452128eeb7198a741ac874afe1863298, type: 3}
     - target: {fileID: 1957962466937022140, guid: e761d3709e4814c469655272467c8fbf, type: 3}
       propertyPath: RacoonsType.Array.data[0].SpawnPercentile
-      value: 30
+      value: 25
       objectReference: {fileID: 0}
     - target: {fileID: 1957962466937022140, guid: e761d3709e4814c469655272467c8fbf, type: 3}
       propertyPath: RacoonsType.Array.data[1].SpawnPercentile
+      value: 25
+      objectReference: {fileID: 0}
+    - target: {fileID: 1957962466937022140, guid: e761d3709e4814c469655272467c8fbf, type: 3}
+      propertyPath: RacoonsType.Array.data[2].SpawnPercentile
+      value: 25
+      objectReference: {fileID: 0}
+    - target: {fileID: 1957962466937022140, guid: e761d3709e4814c469655272467c8fbf, type: 3}
+      propertyPath: RacoonsType.Array.data[3].SpawnPercentile
+      value: 25
+      objectReference: {fileID: 0}
+    - target: {fileID: 1957962466937022140, guid: e761d3709e4814c469655272467c8fbf, type: 3}
+      propertyPath: RacoonsType.Array.data[4].SpawnPercentile
       value: 70
       objectReference: {fileID: 0}
     - target: {fileID: 1957962466937022140, guid: e761d3709e4814c469655272467c8fbf, type: 3}

@@ -76,7 +76,7 @@ public class S_EnemyMovement : MonoBehaviour
     private void MovementToFlee()
     {
         _agent.SetDestination(extractionPoint.transform.position);
-        if (Vector3.Distance(transform.position, extractionPoint.transform.position) <= _agent.stoppingDistance + 1)
+        if (Vector3.Distance(transform.position, extractionPoint.transform.position) <= _agent.stoppingDistance + 2)
         {
             print("arrived at end");
             stopEverything = true;
