@@ -8,6 +8,8 @@ public class S_PlayerInput : MonoBehaviour
     private S_Interact _playerInteract;
     private S_Attack _playerAttack;
     private S_PauseMenu _pauseMenu;
+    private S_ChangeCamera _cameraManager;
+    
 
 
     public Vector2 look;
@@ -18,6 +20,7 @@ public class S_PlayerInput : MonoBehaviour
     public bool launchAttackMelee = false;
     public bool launchAttackProjectile = false;
     public bool pause = false;
+    public bool cameraManager = false;
 
     public bool sprintGetSet
     {
@@ -79,6 +82,19 @@ public class S_PlayerInput : MonoBehaviour
         }
     }
 
+    public bool cameraManagerGetSet
+    {
+        get { return cameraManager; }
+        set
+        {
+            cameraManager = value;
+            _cameraManager.ChangeCamera();
+        }
+    }
+    
+    
+    
+    
 
     private void Start()
     {
@@ -86,6 +102,7 @@ public class S_PlayerInput : MonoBehaviour
         _playerInteract = GetComponent<S_Interact>();
         _playerAttack = GetComponent<S_Attack>();
         _pauseMenu = GetComponent<S_PauseMenu>();
+        _cameraManager = GetComponent<S_ChangeCamera>();
     }
 
     private void OnLook(InputValue value)
@@ -126,6 +143,11 @@ public class S_PlayerInput : MonoBehaviour
     public void OnPause(InputValue value)
     {
         pauseGetSet = value.isPressed;
+    }
+
+    public void OnCameraManager(InputValue value)
+    {
+        cameraManagerGetSet = value.isPressed;
     }
 }
 

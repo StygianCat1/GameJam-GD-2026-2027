@@ -70,6 +70,15 @@
                     "initialStateCheck": false
                 },
                 {
+                    "name": "CameraManager",
+                    "type": "Button",
+                    "id": "e6775370-af3f-4c86-90b1-d23a729d0b05",
+                    "expectedControlType": "",
+                    "processors": "",
+                    "interactions": "",
+                    "initialStateCheck": false
+                },
+                {
                     "name": "Previous",
                     "type": "Button",
                     "id": "2776c80d-3c14-4091-8c56-d04ced07a2b0",
@@ -91,15 +100,6 @@
                     "name": "Pause",
                     "type": "Button",
                     "id": "1af82d39-3641-472c-a1d5-ba857346a0c0",
-                    "expectedControlType": "",
-                    "processors": "",
-                    "interactions": "",
-                    "initialStateCheck": false
-                },
-                {
-                    "name": "CameraManager",
-                    "type": "Button",
-                    "id": "47a3cb39-426f-4953-8f57-a5590f9e38cd",
                     "expectedControlType": "",
                     "processors": "",
                     "interactions": "",
@@ -329,6 +329,17 @@
                 },
                 {
                     "name": "",
+                    "id": "2ead2eb1-3179-488f-93bb-ad683aa5e5fc",
+                    "path": "<Keyboard>/o",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "Keyboard&Mouse",
+                    "action": "CameraManager",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
                     "id": "ca4617cd-a24a-4088-a98f-1f5fbb595b8d",
                     "path": "<Mouse>/rightButton",
                     "interactions": "",
@@ -346,17 +357,6 @@
                     "processors": "",
                     "groups": "",
                     "action": "Pause",
-                    "isComposite": false,
-                    "isPartOfComposite": false
-                },
-                {
-                    "name": "",
-                    "id": "0fb6cea2-163f-415a-a532-4bb04f6a7668",
-                    "path": "<Keyboard>/o",
-                    "interactions": "",
-                    "processors": "",
-                    "groups": ";Keyboard&Mouse",
-                    "action": "CameraManager",
                     "isComposite": false,
                     "isPartOfComposite": false
                 }
