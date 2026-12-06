@@ -8,14 +8,14 @@ public class Pause : MonoBehaviour
 
     private void OnEnable()
     {
-        Cursor.visible = true;
+        Cursor.lockState = CursorLockMode.None;
         Time.timeScale = 0;
     }
 
     public void ResumeButton()
     {
        Time.timeScale = 1;
-       Cursor.visible = false;
+       Cursor.lockState = CursorLockMode.Locked;
        gameObject.SetActive(false);
     }
 

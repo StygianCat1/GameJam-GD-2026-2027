@@ -350,6 +350,14 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: -2639314411933194172, guid: cde5b93c5060af54c90df86ca2605e3f, type: 3}
+      propertyPath: mouseSensibilityAxisX
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: -2639314411933194172, guid: cde5b93c5060af54c90df86ca2605e3f, type: 3}
+      propertyPath: mouseSensibilityAxisY
+      value: 2
+      objectReference: {fileID: 0}
     - target: {fileID: 1594450641548794144, guid: cde5b93c5060af54c90df86ca2605e3f, type: 3}
       propertyPath: m_Name
       value: Player
@@ -813,7 +821,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 2225900406883108858, guid: d6563207d41f26c41ad670eb0daa6c3c, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 0
+      value: -0.5
       objectReference: {fileID: 0}
     - target: {fileID: 2225900406883108858, guid: d6563207d41f26c41ad670eb0daa6c3c, type: 3}
       propertyPath: m_LocalPosition.z
@@ -1040,7 +1048,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 2225900406883108858, guid: d6563207d41f26c41ad670eb0daa6c3c, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 0
+      value: -0.5
       objectReference: {fileID: 0}
     - target: {fileID: 2225900406883108858, guid: d6563207d41f26c41ad670eb0daa6c3c, type: 3}
       propertyPath: m_LocalPosition.z
@@ -1097,7 +1105,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 2225900406883108858, guid: d6563207d41f26c41ad670eb0daa6c3c, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 0
+      value: -0.5
       objectReference: {fileID: 0}
     - target: {fileID: 2225900406883108858, guid: d6563207d41f26c41ad670eb0daa6c3c, type: 3}
       propertyPath: m_LocalPosition.z
@@ -1146,15 +1154,15 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 1299617268933282866, guid: e761d3709e4814c469655272467c8fbf, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 9.657678
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 1299617268933282866, guid: e761d3709e4814c469655272467c8fbf, type: 3}
       propertyPath: m_LocalPosition.y
-      value: -1.1988322
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 1299617268933282866, guid: e761d3709e4814c469655272467c8fbf, type: 3}
       propertyPath: m_LocalPosition.z
-      value: 4.4101667
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 1299617268933282866, guid: e761d3709e4814c469655272467c8fbf, type: 3}
       propertyPath: m_LocalRotation.w
@@ -1211,18 +1219,18 @@ PrefabInstance:
     - target: {fileID: 1957962466937022140, guid: e761d3709e4814c469655272467c8fbf, type: 3}
       propertyPath: RacoonsType.Array.data[0].RacoonPrefab
       value: 
-      objectReference: {fileID: 3247113442703553184, guid: e587a911aaa5c58408cea66edbb12151, type: 3}
+      objectReference: {fileID: 3247113442703553184, guid: 1c51e9651b9b159478cccea0bcf12a28, type: 3}
     - target: {fileID: 1957962466937022140, guid: e761d3709e4814c469655272467c8fbf, type: 3}
       propertyPath: RacoonsType.Array.data[1].RacoonPrefab
       value: 
-      objectReference: {fileID: 3247113442703553184, guid: 54e1ae4c48e87644391f9af4c46bea12, type: 3}
+      objectReference: {fileID: 3247113442703553184, guid: 1c51e9651b9b159478cccea0bcf12a28, type: 3}
     - target: {fileID: 1957962466937022140, guid: e761d3709e4814c469655272467c8fbf, type: 3}
       propertyPath: RacoonsType.Array.data[0].SpawnPercentile
-      value: 70
+      value: 30
       objectReference: {fileID: 0}
     - target: {fileID: 1957962466937022140, guid: e761d3709e4814c469655272467c8fbf, type: 3}
       propertyPath: RacoonsType.Array.data[1].SpawnPercentile
-      value: 30
+      value: 70
       objectReference: {fileID: 0}
     - target: {fileID: 1957962466937022140, guid: e761d3709e4814c469655272467c8fbf, type: 3}
       propertyPath: Spawners.Array.data[0].RacoonSpawnerGameObject

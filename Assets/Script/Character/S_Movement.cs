@@ -38,7 +38,7 @@ public class S_Movement : MonoBehaviour
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     private void Start()
     {
-        Cursor.visible = false;
+        Cursor.lockState = CursorLockMode.Locked;
         _playerInput = GetComponent<S_PlayerInput>();
         _rigidbody = GetComponent<Rigidbody>();
         _rigidbody.freezeRotation = true;
@@ -65,8 +65,8 @@ public class S_Movement : MonoBehaviour
 
     private void Look()
     {
-        float mouseX = _playerInput.look.x * mouseSensibilityAxisX;
-        float mouseY = _playerInput.look.y * mouseSensibilityAxisY;
+        float mouseX = _playerInput.look.x * mouseSensibilityAxisX * Time.deltaTime;
+        float mouseY = _playerInput.look.y * mouseSensibilityAxisY * Time.deltaTime;
         
         xRotation -= mouseY;
         xRotation = Mathf.Clamp(xRotation, -75f, 75f);
