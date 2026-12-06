@@ -10,6 +10,8 @@ public class S_GameEndMenu : MonoBehaviour
 
     private void OnEnable()
     {
+        Time.timeScale = 0;
+        Cursor.lockState = CursorLockMode.None;
         if (hasWon)
         {
             VictoryScreen.SetActive(true);

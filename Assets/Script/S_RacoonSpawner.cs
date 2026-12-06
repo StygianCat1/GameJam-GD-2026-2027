@@ -32,6 +32,7 @@ public class S_RacoonSpawner : MonoBehaviour
     [SerializeField] public GameObject endMenuref;
     
     private int totalOfRacoon = 0;
+    private int ExitedRacoon = 3;
     
     
     // Start is called once before the first execution of Update after the MonoBehaviour is created
@@ -117,10 +118,26 @@ public class S_RacoonSpawner : MonoBehaviour
         }
     }
 
+    public void LoseRacoon()
+    {
+        ExitedRacoon -= 1;
+        if (ExitedRacoon <= 0)
+        {
+            print("Make player lose");
+            Time.timeScale = 0.5f;
+            Invoke(nameof(HasLost), 1.0f);
+        }
+    }
+
+    private void HasLost()
+    {
+        endMenuref.GetComponent<S_GameEndMenu>().hasWon = false;
+        endMenuref.SetActive(true);
+    }
+
     private void HasWon()
     {
         endMenuref.GetComponent<S_GameEndMenu>().hasWon = true;
         endMenuref.SetActive(true);
-        
     }
 }

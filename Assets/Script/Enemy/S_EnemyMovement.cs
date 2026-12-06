@@ -78,7 +78,9 @@ public class S_EnemyMovement : MonoBehaviour
         _agent.SetDestination(extractionPoint.transform.position);
         if (Vector3.Distance(transform.position, extractionPoint.transform.position) <= _agent.stoppingDistance + 1)
         {
-            print("arrived at end");  
+            print("arrived at end");
+            stopEverything = true;
+            Invoke(nameof(Exited), 4);
         }
     }
 
@@ -118,6 +120,15 @@ public class S_EnemyMovement : MonoBehaviour
         enemyState = keptEnemyState;
     }
 
+
+    public void Exited()
+    {
+        _agent.enabled = false;
+        _racoonCollider.enabled = false;
+        _racoonSpawner.LoseRacoon();
+        _racoonSpawner.RemoveRacoonForWin();
+        Destroy(gameObject, 1);
+    }
 
     public void TakeKnockBack(Transform knockBackSource)
     {
